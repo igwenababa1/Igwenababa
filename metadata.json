@@ -1,0 +1,5 @@
+{
+  "name": "Stealth Surveillance Simulation Environment",
+  "description": "An advanced stealth surveillance simulation environment designed for cybersecurity research and defensive strategy development. This tool models sophisticated stealth techniques to help security professionals proactively understand and defend against complex cyber threats.",
+  "requestFramePermissions": []
+}
